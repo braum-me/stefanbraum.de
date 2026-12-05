@@ -29,7 +29,7 @@ export const timeline: TimelineEntry[] = [
       de: "Gesamtverantwortung für die globale IT über alle Standorte: Infrastruktur, SAP/Applications, Informationssicherheit, IT-Strategie.",
       en: "Overall responsibility for global IT across all sites: infrastructure, SAP/applications, information security, IT strategy.",
     },
-    tags: ["Leadership", "IT-Strategie", "SAP", "ISMS"],
+    tags: ["Leadership", "IT-Strategie", "SAP", "AI"],
   },
   {
     id: "braum-consulting",
