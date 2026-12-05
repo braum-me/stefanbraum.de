@@ -33,11 +33,7 @@ const currentRole = localized(currentPosition.title, locale);
             <span class="hero-role-sep" aria-hidden="true">&middot;</span>
             <span class="hero-role-employer">{currentPosition.employer.name}</span>
           </span>
-          <span class="hero-role-title">
-            {currentRole.split(" / ").map((part, i, parts) => (
-              <Fragment><span class="whitespace-nowrap">{i < parts.length - 1 ? `${part} /` : part}</span>{" "}</Fragment>
-            ))}
-          </span>
+          <span class="hero-role-title">{currentRole}</span>
         </p>
 
         <p

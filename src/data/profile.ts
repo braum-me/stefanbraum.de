@@ -37,12 +37,12 @@ export const profile = {
   familyName: "Braum",
   currentPosition: {
     title: {
-      de: "VP Global IT / Head of Global IT",
-      en: "VP Global IT / Head of Global IT",
+      de: "VP Global IT",
+      en: "VP Global IT",
     },
     titleShort: {
-      de: "VP Global IT / Head of Global IT",
-      en: "VP Global IT / Head of Global IT",
+      de: "VP Global IT",
+      en: "VP Global IT",
     },
     employer: {
       name: "Eissmann Group Automotive",

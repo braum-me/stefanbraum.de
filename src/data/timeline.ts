@@ -23,7 +23,7 @@ export const timeline: TimelineEntry[] = [
     id: "eissmann-vp-global-it",
     start: "2026-12",
     end: null,
-    role: { de: "VP Global IT / Head of Global IT", en: "VP Global IT / Head of Global IT" },
+    role: { de: "VP Global IT", en: "VP Global IT" },
     company: "Eissmann Group Automotive",
     summary: {
       de: "Gesamtverantwortung für die globale IT über alle Standorte: Infrastruktur, SAP/Applications, Informationssicherheit, IT-Strategie.",
