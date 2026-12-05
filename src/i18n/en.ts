@@ -49,7 +49,7 @@ export const en: Translations = {
     headlinePart2: "Execution.",
     currentRoleLabel: "Currently",
     sublineDefault:
-      "I am responsible for application and integration architecture, ISMS and IT security, and the practical use of AI in a global IT/SAP organization in the German industrial mid-market. Technically, I stay hands-on: own platforms, automation, SaaS.",
+      "I lead global IT for a Tier 1 automotive supplier, covering infrastructure, SAP and applications, information security, and IT strategy. I stay hands-on by building my own platforms, automating workflows, and developing SaaS products.",
     sublineConsulting:
       "Mid-market consulting on AI, enterprise architecture, and IT strategy. Initial conversation via braum.consulting.",
     ctaPrimary: "Get in touch",
@@ -106,14 +106,15 @@ export const en: Translations = {
         id: "leadership",
         number: "06",
         title: "Leadership & Team",
-        body: "Team building, direct reports, deputy lead, KPI steering. Short paths to executive management and business units.",
+        body: "Team building, direct reports, overall responsibility for global IT, KPI steering. Short paths to executive management and business units.",
       },
     ],
   },
   cases: {
     eyebrow: "Stefan Braum - Portfolio",
     headline: "Portfolio.",
-    sublineTemplate: "{count} projects from main job and own practice. Clients anonymized.",
+    sublineTemplate:
+      "{count} projects from my career and independent practice. Clients anonymized.",
     filterAria: "Portfolio filter",
     filterAll: "All",
     empty: "Projects in this pillar coming.",
@@ -125,6 +126,7 @@ export const en: Translations = {
       concept: "Concept",
       completed: "Completed",
       "handed-over": "Completed & handed over",
+      transferred: "Handed over",
       "pre-evaluation-completed": "Pre-evaluation completed",
     },
     statusHint: {
@@ -135,6 +137,7 @@ export const en: Translations = {
       concept: "Target state or concept, not yet implemented",
       completed: "Project completed",
       "handed-over": "Designed, completed and handed over to the responsible team",
+      transferred: "Handed over at the change of role",
       "pre-evaluation-completed": "Pre-evaluation completed, decision rests with management",
     },
     domainTags: {
@@ -188,7 +191,7 @@ export const en: Translations = {
     eyebrow: "Stefan Braum - Career",
     headline: "Career.",
     subline:
-      "From IT systems-integration apprenticeship to deputy lead of a global IT/SAP organization. In parallel, since 2023, own consulting practice with Braum Consulting and a SaaS build in self-direction.",
+      "From IT systems-integration apprenticeship to leading global IT at a Tier 1 automotive supplier. In parallel, since 2023, own consulting practice with Braum Consulting and a SaaS build in self-direction.",
     present: "Today",
     parallelRole: "parallel role",
   },

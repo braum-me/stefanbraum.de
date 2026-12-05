@@ -9,6 +9,7 @@
  *   concept                   Zielbild/Konzept
  *   completed                 abgeschlossen
  *   handed-over               abgeschlossen und übergeben
+ *   transferred               beim Rollenwechsel übergeben (kein Abschluss behauptet)
  *   pre-evaluation-completed  Vorevaluierung abgeschlossen (keine Entscheidung behauptet)
  *
  * Ohne `status` wird heuristisch aus `period` abgeleitet (nur ongoing | completed):
@@ -29,6 +30,7 @@ export const CASE_STATUSES = [
   "concept",
   "completed",
   "handed-over",
+  "transferred",
   "pre-evaluation-completed",
 ] as const;
 

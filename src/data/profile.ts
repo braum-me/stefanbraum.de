@@ -37,17 +37,17 @@ export const profile = {
   familyName: "Braum",
   currentPosition: {
     title: {
-      de: "Teamleiter IT Applications & stellv. Global Head of IT/SAP",
-      en: "Team Lead IT Applications & Deputy Global Head of IT/SAP",
+      de: "VP Global IT / Head of Global IT",
+      en: "VP Global IT / Head of Global IT",
     },
     titleShort: {
-      de: "Teamleiter IT Apps & stellv. Global Head IT/SAP",
-      en: "Team Lead IT Apps & Deputy Global Head IT/SAP",
+      de: "VP Global IT / Head of Global IT",
+      en: "VP Global IT / Head of Global IT",
     },
     employer: {
-      name: "ODW-Elektrik",
+      name: "Eissmann Group Automotive",
     },
-    since: "2021-04",
+    since: "2026-12",
   } satisfies Position,
   location: {
     locality: "Sinntal",

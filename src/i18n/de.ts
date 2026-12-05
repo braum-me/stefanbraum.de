@@ -239,7 +239,7 @@ export const de: Translations = {
     headlinePart2: "Umsetzung.",
     currentRoleLabel: "Aktuell",
     sublineDefault:
-      "Ich verantworte Anwendungs- und Integrationsarchitektur, ISMS und IT-Security sowie den praktischen Einsatz von AI in einer globalen IT/SAP-Organisation im industriellen Mittelstand. Technisch bleibe ich hands-on: eigene Plattformen, Automatisierung, SaaS.",
+      "Ich verantworte die globale IT eines Automotive-Tier-1-Zulieferers: Infrastruktur, SAP und Applications, Informationssicherheit und IT-Strategie. Technisch bleibe ich hands-on: eigene Plattformen, Automatisierung, SaaS.",
     sublineConsulting:
       "Beratung im Mittelstand zu AI, Enterprise-Architektur und IT-Strategie. Erstgespräch über braum.consulting.",
     ctaPrimary: "Kontakt aufnehmen",
@@ -297,7 +297,7 @@ export const de: Translations = {
         id: "leadership",
         number: "06",
         title: "Führung & Team",
-        body: "Teamaufbau, Direct Reports, stellv. Leitung, KPI-Steuerung. Kurze Wege zu Geschäftsführung und Fachbereichen.",
+        body: "Teamaufbau, Direct Reports, Gesamtverantwortung globale IT, KPI-Steuerung. Kurze Wege zu Geschäftsführung und Fachbereichen.",
       },
     ],
   },
@@ -305,7 +305,7 @@ export const de: Translations = {
     eyebrow: "Stefan Braum - Portfolio",
     headline: "Portfolio.",
     sublineTemplate:
-      "{count} Projekte aus Hauptjob und Selbstständigkeit. Auftraggeber anonymisiert.",
+      "{count} Projekte aus beruflichen Stationen und Selbstständigkeit. Auftraggeber anonymisiert.",
     filterAria: "Portfolio-Filter",
     filterAll: "Alle",
     empty: "Projekte in dieser Säule folgen.",
@@ -317,6 +317,7 @@ export const de: Translations = {
       concept: "Zielbild",
       completed: "Abgeschlossen",
       "handed-over": "Abgeschlossen & übergeben",
+      transferred: "Übergeben",
       "pre-evaluation-completed": "Vorevaluierung abgeschlossen",
     },
     statusHint: {
@@ -327,6 +328,7 @@ export const de: Translations = {
       concept: "Zielbild bzw. Konzept, noch nicht umgesetzt",
       completed: "Projekt abgeschlossen",
       "handed-over": "Konzipiert, abgeschlossen und an das verantwortliche Team übergeben",
+      transferred: "Beim Rollenwechsel übergeben",
       "pre-evaluation-completed":
         "Vorevaluierung abgeschlossen, Entscheidung liegt beim Management",
     },
@@ -381,7 +383,7 @@ export const de: Translations = {
     eyebrow: "Stefan Braum - Stationen",
     headline: "Stationen.",
     subline:
-      "Von der Ausbildung zum Fachinformatiker bis zur stellv. Leitung einer globalen IT/SAP-Organisation. Parallel seit 2023 eigene Selbstständigkeit mit Braum Consulting und ein SaaS-Aufbau in Eigenregie.",
+      "Von der Ausbildung zum Fachinformatiker bis zur Leitung der globalen IT eines Automotive-Tier-1. Parallel seit 2023 eigene Selbstständigkeit mit Braum Consulting und ein SaaS-Aufbau in Eigenregie.",
     present: "Heute",
     parallelRole: "Parallelrolle",
   },

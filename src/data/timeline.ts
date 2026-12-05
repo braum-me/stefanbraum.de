@@ -20,21 +20,33 @@ export interface TimelineEntry {
 
 export const timeline: TimelineEntry[] = [
   {
+    id: "eissmann-vp-global-it",
+    start: "2026-12",
+    end: null,
+    role: { de: "VP Global IT / Head of Global IT", en: "VP Global IT / Head of Global IT" },
+    company: "Eissmann Group Automotive",
+    summary: {
+      de: "Gesamtverantwortung für die globale IT über alle Standorte: Infrastruktur, SAP/Applications, Informationssicherheit, IT-Strategie.",
+      en: "Overall responsibility for global IT across all sites: infrastructure, SAP/applications, information security, IT strategy.",
+    },
+    tags: ["Leadership", "IT-Strategie", "SAP", "ISMS"],
+  },
+  {
     id: "braum-consulting",
     start: "2023-06",
     end: null,
     role: { de: "Founder", en: "Founder" },
     company: "Braum Consulting",
     summary: {
-      de: "Beratung im Mittelstand zu AI, Enterprise-Architektur und IT-Strategie. Parallel zum Hauptjob, 15 Mandate im Portfolio.",
-      en: "Consulting for mid-sized companies on AI, enterprise architecture and IT strategy. Alongside my main role, with 15 engagements in the portfolio.",
+      de: "Beratung im Mittelstand zu AI, Enterprise-Architektur und IT-Strategie. Parallel zum Hauptjob, 20+ Mandate im Portfolio.",
+      en: "Consulting for mid-sized companies on AI, enterprise architecture and IT strategy. Alongside my main role, with 20+ engagements in the portfolio.",
     },
     tags: ["Consulting", "AI", "Strategy"],
   },
   {
     id: "odw-data-analytics",
     start: "2022-07",
-    end: null,
+    end: "2026-11",
     role: {
       de: "Deputy Teamleader Data Analytics & BI",
       en: "Deputy Teamleader Data Analytics & BI",
@@ -42,23 +54,23 @@ export const timeline: TimelineEntry[] = [
     company: "ODW-Elektrik",
     parallel: true,
     summary: {
-      de: "Mitverantwortung für Data- & Analytics-Strategie. Aufbau und Governance der BI-Plattform (SAP SAC/DWC, Power BI, Microsoft Fabric). KPI-/Reporting-Standards für Management und Fachbereiche, Self-Service-Enablement.",
-      en: "Shared responsibility for the data and analytics strategy. Building and governing the BI platform (SAP SAC/DWC, Power BI, Microsoft Fabric). KPI and reporting standards for management and business units, self-service enablement.",
+      de: "Mitverantwortete die Data- & Analytics-Strategie. Zu den Aufgaben gehörten Aufbau und Governance der BI-Plattform (SAP SAC/DWC, Power BI, Microsoft Fabric), KPI-/Reporting-Standards für Management und Fachbereiche sowie Self-Service-Enablement.",
+      en: "Shared responsibility for the data and analytics strategy. The work covered building and governing the BI platform (SAP SAC/DWC, Power BI, Microsoft Fabric), KPI and reporting standards for management and business units, and self-service enablement.",
     },
     tags: ["BI", "Data", "Governance"],
   },
   {
     id: "odw-team-lead-apps",
     start: "2021-04",
-    end: null,
+    end: "2026-11",
     role: {
       de: "Team Lead IT Applications & dep. Global Head of IT/SAP",
       en: "Team Lead IT Applications & dep. Global Head of IT/SAP",
     },
     company: "ODW-Elektrik",
     summary: {
-      de: "Team Lead Applications (Modern Work, AI, IAM, Automatisierung, Eigenentwicklungen). Stellv. Leitung der globalen IT/SAP-Org mit 35 MA, Führungsverantwortung für 6 disziplinarische Direct Reports. Verantwortung für IT-Strategie und Anwendungs-/Integrationsarchitektur, ISMS und IT-Security sowie die Steuerung von Transformationsinitiativen.",
-      en: "Team lead for applications (modern work, AI, IAM, automation, in-house development). Deputy head of the global IT/SAP organization with 35 staff, with line management of 6 direct reports. Responsible for IT strategy and application/integration architecture, ISMS and IT security, and for steering transformation initiatives.",
+      de: "Leitete das Team Applications (Modern Work, AI, IAM, Automatisierung, Eigenentwicklungen). War stellv. Leiter der globalen IT/SAP-Org mit 35 MA und führte 6 disziplinarische Direct Reports. Verantwortete IT-Strategie und Anwendungs-/Integrationsarchitektur, ISMS und IT-Security sowie die Steuerung von Transformationsinitiativen.",
+      en: "Led the applications team (modern work, AI, IAM, automation, in-house development). Was deputy head of the global IT/SAP organization with 35 staff, with line management of 6 direct reports. Was responsible for IT strategy and application/integration architecture, ISMS and IT security, and for steering transformation initiatives.",
     },
     tags: ["Leadership", "IT/SAP", "ISMS", "Architecture"],
   },
