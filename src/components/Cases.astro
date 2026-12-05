@@ -322,7 +322,7 @@ const sublineText = t.cases.sublineTemplate.replace("{count}", String(totalCases
     transform: translateX(2px);
   }
 
-  /* Status pill: ongoing (mint, pulse) | in-operation (mint, statisch) | pilot/preparation (gestrichelt) | concept/handed-over/pre-evaluation (cream, dezent) */
+  /* Status pill: ongoing (mint, pulse) | in-operation (mint, statisch) | pilot/preparation (gestrichelt) | concept/handed-over/transferred/pre-evaluation (cream, dezent) */
   .pf-status-pill {
     display: inline-flex;
     align-items: center;
@@ -346,6 +346,7 @@ const sublineText = t.cases.sublineTemplate.replace("{count}", String(totalCases
   /* Konzept, Abschluss-Varianten: dezent (cream) */
   .pf-status-pill[data-status="concept"],
   .pf-status-pill[data-status="handed-over"],
+  .pf-status-pill[data-status="transferred"],
   .pf-status-pill[data-status="pre-evaluation-completed"] {
     border: 1px solid rgba(242, 239, 228, 0.18);
     background: rgba(242, 239, 228, 0.04);

@@ -59,16 +59,18 @@ describe("timeline", () => {
     const de = timeline.map((e) => formatPeriod(e, "de", "Heute"));
     const en = timeline.map((e) => formatPeriod(e, "en", "Today"));
     assert.deepEqual(de, [
+      "Dez 2026 - Heute",
       "Jun 2023 - Heute",
-      "Jul 2022 - Heute",
-      "Apr 2021 - Heute",
+      "Jul 2022 - Nov 2026",
+      "Apr 2021 - Nov 2026",
       "Aug 2018 - Mär 2021",
       "Sep 2014 - Jun 2018",
     ]);
     assert.deepEqual(en, [
+      "Dec 2026 - Today",
       "Jun 2023 - Today",
-      "Jul 2022 - Today",
-      "Apr 2021 - Today",
+      "Jul 2022 - Nov 2026",
+      "Apr 2021 - Nov 2026",
       "Aug 2018 - Mar 2021",
       "Sep 2014 - Jun 2018",
     ]);

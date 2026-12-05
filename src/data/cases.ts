@@ -213,110 +213,6 @@ export function localizeCase(c: CaseStudy, locale: ContentLocale): LocalizedCase
 export const cases: CaseStudy[] = [
   // ─── 2026 ───────────────────────────────────────────────
   {
-    id: "outline-knowledge-base",
-    origin: "employer",
-    category: "engineering",
-    period: "2026 - laufend",
-    status: "ongoing",
-    kind: "Build",
-    title: "Enterprise-Wissensbasis mit Outline (self-hosted)",
-    anchor: "Tier-2 Automotive · IT-Dokumentation · Self-Hosted · 6 Standorte",
-    context:
-      "Microsoft-Stack-Mittelständler mit M365, SAP, Azure und Copilot als AI-Backbone, aber ohne strukturierte IT-Dokumentation. Copilot ohne fütterbare Quellen liefert allgemeine Floskeln und veraltete SharePoint-Fundstücke. OneNote, Confluence, Loop und Notion alle nicht passend - jeweils aus unterschiedlichen Gründen (Struktur, Alter, Lose Granularität, AI-Silo-Konflikt).",
-    intervention:
-      "Outline (BSL 1.1) als Wiki-Foundation für die IT-Dokumentation, self-hosted im eigenen Rechenzentrum als Docker-Container, Anmeldung über Entra-SSO. Im Einsatz für alle IT-Teams an 6 Standorten, gegliedert in 9 thematische Collections. KI-Dokumentations-Agent in Copilot Studio für Onboarding, Schnellsuche und Übersichten; die Anbindung über einen MCP-Server ist geplant. Compliance-Profil ISO 27001 / TISAX / NIS2 durch Datenresidenz, Versionshistorie, Audit-Logs und granulare Berechtigungen. Abgrenzung: Outline ist die IT-Dokumentation, das unternehmensweite Wissen liegt im Intranet.",
-    metrics: [
-      { value: "Self-Host", label: "Eigenes Rechenzentrum" },
-      { value: "6 Standorte", label: "Alle IT-Teams" },
-      { value: "9 Collections", label: "Thematisch strukturiert" },
-    ],
-    tags: ["IT-Dokumentation", "Outline", "Self-Host", "Copilot Studio", "Entra SSO"],
-    blogSlug: "2026-03-29-full-microsoft-stack-open-source-doku",
-    en: {
-      kind: "Build",
-      title: "Enterprise Knowledge Base with Outline (self-hosted)",
-      anchor: "Tier-2 automotive · IT documentation · Self-hosted · 6 sites",
-      context:
-        "Mid-sized company on the Microsoft stack, with M365, SAP, Azure and Copilot as its AI backbone, but without structured IT documentation. Without sources to draw on, Copilot returned generic phrases and outdated SharePoint findings. OneNote, Confluence, Loop and Notion each fell short for different reasons (structure, age, granularity, competing AI silo).",
-      intervention:
-        "Outline (BSL 1.1) as the wiki foundation for IT documentation, self-hosted as a Docker container in the company's own data center, with Entra SSO sign-in. Used by all IT teams across 6 sites and organized into 9 thematic collections. An AI documentation agent in Copilot Studio supports onboarding, quick search and overviews; an MCP server integration is planned. Compliance profile for ISO 27001 / TISAX / NIS2 through data residency, version history, audit logs and granular permissions. Scope: Outline holds IT documentation; company-wide knowledge lives in the intranet.",
-      metrics: [
-        { value: "Self-host", label: "Own data center" },
-        { value: "6 sites", label: "All IT teams" },
-        { value: "9 collections", label: "Organized by topic" },
-      ],
-    },
-  },
-  {
-    id: "microsoft-places-hybrid-workplace",
-    origin: "employer",
-    category: "enterprise",
-    domainTags: ["modern-workplace"],
-    period: "2026 - laufend",
-    status: "pilot",
-    kind: "Adoption",
-    title: "Microsoft Places - Hybrid Workplace & Desk Booking",
-    anchor: "Tier-2 Automotive · Modern Workplace · Pilot mit drei Bereichen",
-    context:
-      "Hybrides Arbeiten braucht eine verlässliche Sicht darauf, wer wann vor Ort ist und welche Arbeitsplätze und Räume verfügbar sind. Bisher fehlte dafür eine einheitliche, in Microsoft 365 integrierte Lösung.",
-    intervention:
-      "Einführung von Microsoft Places, zunächst als Pilot mit drei Bereichen (IT Applications, SAP, IT-Leitung). Gruppenbasierte Freigabe, Arbeitsplatz- und Raumstruktur über mehrere Gebäude und getrennte Buchungsrechte je Arbeitsplatz. Der weitere Rollout erfolgt schrittweise über Pilotgruppen.",
-    metrics: [
-      { value: "Pilot", label: "Drei Bereiche" },
-      { value: "Mehrere Gebäude", label: "Arbeitsplatz- und Raumstruktur" },
-      { value: "Schrittweise", label: "Rollout über Pilotgruppen" },
-    ],
-    tags: ["Microsoft Places", "Hybrid Work", "Desk Booking", "M365"],
-    en: {
-      kind: "Adoption",
-      title: "Microsoft Places - Hybrid Workplace & Desk Booking",
-      anchor: "Tier-2 automotive · Modern workplace · Pilot with three departments",
-      context:
-        "Hybrid work needs a reliable view of who is on site when, and which desks and rooms are available. A consistent solution integrated into Microsoft 365 was missing.",
-      intervention:
-        "Introduction of Microsoft Places, starting as a pilot with three departments (IT Applications, SAP, IT management). Group-based access, a desk and room structure across several buildings, and separate booking rights per desk. Further rollout proceeds step by step through pilot groups.",
-      metrics: [
-        { value: "Pilot", label: "Three departments" },
-        { value: "Several buildings", label: "Desk and room structure" },
-        { value: "Step by step", label: "Rollout via pilot groups" },
-      ],
-    },
-  },
-  {
-    id: "catena-x-preparation",
-    origin: "employer",
-    category: "transformation",
-    period: "2026 - laufend",
-    status: "preparation",
-    kind: "Datenraum",
-    title: "Catena-X - Vorbereitung Datenraum & Traceability",
-    anchor: "Tier-2 Automotive · Kundenanforderung Automobil-OEM · Vorbereitung",
-    context:
-      "Ein Automobil-OEM fordert von seinen Zulieferern die Anbindung an das Catena-X-Datenökosystem. Damit verbunden sind Anforderungen an die Rückverfolgbarkeit in der Lieferkette bis auf Einzelteilebene.",
-    intervention:
-      "Vorbereitung der Catena-X-Anbindung: Bewertung der Onboarding-Optionen, Aufnahme der Anforderungen an Lieferketten- und Einzelteil-Rückverfolgbarkeit (u. a. über Maschinendaten) und erste Architekturentscheidungen. Das Vorhaben befindet sich in der Vorbereitung und ist nicht abgeschlossen.",
-    metrics: [
-      { value: "Vorbereitung", label: "Kein Abschluss" },
-      { value: "Onboarding", label: "Optionen bewertet" },
-      { value: "Traceability", label: "Anforderungen aufgenommen" },
-    ],
-    tags: ["Catena-X", "Traceability", "Datenraum", "Supply Chain"],
-    en: {
-      kind: "Data Space",
-      title: "Catena-X - Preparing Data Space Connection & Traceability",
-      anchor: "Tier-2 automotive · Requirement from an automotive OEM · Preparation",
-      context:
-        "An automotive OEM requires its suppliers to connect to the Catena-X data ecosystem. This comes with requirements for supply-chain traceability down to individual parts.",
-      intervention:
-        "Preparing the Catena-X connection: assessing onboarding options, capturing requirements for supply-chain and part-level traceability (including via machine data), and making initial architecture decisions. The initiative is in preparation and not completed.",
-      metrics: [
-        { value: "Preparation", label: "Not completed" },
-        { value: "Onboarding", label: "Options assessed" },
-        { value: "Traceability", label: "Requirements captured" },
-      ],
-    },
-  },
-  {
     id: "aboutexport-saas",
     origin: "own",
     category: "engineering",
@@ -354,70 +250,106 @@ export const cases: CaseStudy[] = [
 
   // ─── 2025 ───────────────────────────────────────────────
   {
-    id: "sap-modernization-azure",
+    id: "outline-knowledge-base",
     origin: "employer",
-    category: "enterprise",
-    period: "2025 - 2027",
-    status: "ongoing",
-    kind: "Architecture",
-    title: "SAP Landscape Modernization in die Private Cloud",
-    anchor: "Tier-2 Automotive · SAP S/4HANA · Azure · Zielarchitektur & Roadmap",
+    category: "engineering",
+    period: "2026",
+    status: "transferred",
+    kind: "Build",
+    title: "Enterprise-Wissensbasis mit Outline (self-hosted)",
+    anchor: "Tier-2 Automotive · IT-Dokumentation · Self-Hosted · 6 Standorte",
     context:
-      "Historisch gewachsene On-Premises-SAP-Landschaft mit umfangreichem Custom Code und ohne Clean Core. Für AI-gestützte SAP-Use-Cases (Joule, SAP OC) und den Roadmap-Horizont 2027 braucht es eine modernisierte Plattform.",
+      "Microsoft-Stack-Mittelständler mit M365, SAP, Azure und Copilot als AI-Backbone, aber ohne strukturierte IT-Dokumentation. Copilot ohne fütterbare Quellen liefert allgemeine Floskeln und veraltete SharePoint-Fundstücke. OneNote, Confluence, Loop und Notion alle nicht passend - jeweils aus unterschiedlichen Gründen (Struktur, Alter, Lose Granularität, AI-Silo-Konflikt).",
     intervention:
-      "Erarbeitung von Zielarchitektur und Modernisierungs-Roadmap für eine historisch gewachsene SAP-Landschaft: SAP on Azure, Clean-Core-Ansatz mit Bewertung des Custom Codes, Identity- und SSO-Konzept, Teststrategie sowie Cutover- und Hypercare-Konzept. Meine Rolle umfasst Architektur und Roadmap, nicht die Gesamtumsetzung des Programms.",
+      "Outline (BSL 1.1) als Wiki-Foundation für die IT-Dokumentation, self-hosted im eigenen Rechenzentrum als Docker-Container, Anmeldung über Entra-SSO. Im Einsatz für alle IT-Teams an 6 Standorten, gegliedert in 9 thematische Collections. KI-Dokumentations-Agent in Copilot Studio für Onboarding, Schnellsuche und Übersichten; die Anbindung über einen MCP-Server ist geplant. Compliance-Profil ISO 27001 / TISAX / NIS2 durch Datenresidenz, Versionshistorie, Audit-Logs und granulare Berechtigungen. Abgrenzung: Outline ist die IT-Dokumentation, das unternehmensweite Wissen liegt im Intranet.",
     metrics: [
-      { value: "2027", label: "Roadmap-Horizont" },
-      { value: "Clean Core", label: "Zielbild definiert" },
-      { value: "Architektur", label: "+ Roadmap, keine Gesamtumsetzung" },
+      { value: "Self-Host", label: "Eigenes Rechenzentrum" },
+      { value: "6 Standorte", label: "Alle IT-Teams" },
+      { value: "9 Collections", label: "Thematisch strukturiert" },
     ],
-    tags: ["SAP S/4HANA", "Azure", "Clean Core", "Zielarchitektur", "Roadmap"],
+    tags: ["IT-Dokumentation", "Outline", "Self-Host", "Copilot Studio", "Entra SSO"],
+    blogSlug: "2026-03-29-full-microsoft-stack-open-source-doku",
     en: {
-      kind: "Architecture",
-      title: "SAP Landscape Modernization into the Private Cloud",
-      anchor: "Tier-2 automotive · SAP S/4HANA · Azure · Target architecture & roadmap",
+      kind: "Build",
+      title: "Enterprise Knowledge Base with Outline (self-hosted)",
+      anchor: "Tier-2 automotive · IT documentation · Self-hosted · 6 sites",
       context:
-        "An on-premises SAP landscape that grew over many years, with extensive custom code and no clean core. AI-supported SAP use cases (Joule, SAP OC) and the 2027 roadmap horizon require a modernized platform.",
+        "Mid-sized company on the Microsoft stack, with M365, SAP, Azure and Copilot as its AI backbone, but without structured IT documentation. Without sources to draw on, Copilot returned generic phrases and outdated SharePoint findings. OneNote, Confluence, Loop and Notion each fell short for different reasons (structure, age, granularity, competing AI silo).",
       intervention:
-        "Developing the target architecture and modernization roadmap for an SAP landscape that grew over many years: SAP on Azure, a clean-core approach with custom-code assessment, an identity and SSO concept, a test strategy, and cutover and hypercare concepts. My role covers architecture and roadmap, not the end-to-end delivery of the program.",
+        "Outline (BSL 1.1) as the wiki foundation for IT documentation, self-hosted as a Docker container in the company's own data center, with Entra SSO sign-in. Used by all IT teams across 6 sites and organized into 9 thematic collections. An AI documentation agent in Copilot Studio supports onboarding, quick search and overviews; an MCP server integration is planned. Compliance profile for ISO 27001 / TISAX / NIS2 through data residency, version history, audit logs and granular permissions. Scope: Outline holds IT documentation; company-wide knowledge lives in the intranet.",
       metrics: [
-        { value: "2027", label: "Roadmap horizon" },
-        { value: "Clean core", label: "Target state defined" },
-        { value: "Architecture", label: "+ roadmap, not full delivery" },
+        { value: "Self-host", label: "Own data center" },
+        { value: "6 sites", label: "All IT teams" },
+        { value: "9 collections", label: "Organized by topic" },
       ],
     },
   },
   {
-    id: "plm-web-client-evolution",
+    id: "microsoft-places-hybrid-workplace",
     origin: "employer",
     category: "enterprise",
-    period: "2025 - 2026",
-    status: "ongoing",
-    kind: "Platform",
-    title: "PLM-Weiterentwicklung & Vorbereitung Web-Client-Wechsel",
-    anchor: "Tier-2 Automotive · PLM · CONTACT CIM Database",
+    domainTags: ["modern-workplace"],
+    period: "2026",
+    status: "transferred",
+    kind: "Adoption",
+    title: "Microsoft Places - Hybrid Workplace & Desk Booking",
+    anchor: "Tier-2 Automotive · Modern Workplace · Pilot mit drei Bereichen",
     context:
-      "Die zentrale PLM-Plattform führt Produktdaten und Entwicklungsprozesse. Anders als die EDM-Plattform für CAD- und Engineering-Daten steht hier die Produktdaten- und Prozessführung im Mittelpunkt. Plattform und Betriebsumgebung mussten auf einen aktuellen Stand gebracht und auf den nächsten Major-Release vorbereitet werden.",
+      "Hybrides Arbeiten braucht eine verlässliche Sicht darauf, wer wann vor Ort ist und welche Arbeitsplätze und Räume verfügbar sind. Bisher fehlte dafür eine einheitliche, in Microsoft 365 integrierte Lösung.",
     intervention:
-      "Betrieb und Weiterentwicklung der PLM-Plattform CONTACT CIM Database. Servicelevel-Update einschließlich Migration von Betriebssystem und Laufzeitumgebung, strukturierte Testphasen mit den Fachbereichen und Aufbau einer Key-User-Organisation. Parallel Vorbereitung des Major-Release-Wechsels auf einen reinen Web-Client.",
+      "Einführung von Microsoft Places, zunächst als Pilot mit drei Bereichen (IT Applications, SAP, IT-Leitung). Gruppenbasierte Freigabe, Arbeitsplatz- und Raumstruktur über mehrere Gebäude und getrennte Buchungsrechte je Arbeitsplatz. Der weitere Rollout war schrittweise über Pilotgruppen vorgesehen.",
     metrics: [
-      { value: "Servicelevel", label: "Update inkl. OS + Runtime" },
-      { value: "Key-User", label: "Organisation aufgebaut" },
-      { value: "Web-Client", label: "Major-Release vorbereitet" },
+      { value: "Pilot", label: "Drei Bereiche" },
+      { value: "Mehrere Gebäude", label: "Arbeitsplatz- und Raumstruktur" },
+      { value: "Schrittweise", label: "Rollout über Pilotgruppen" },
     ],
-    tags: ["PLM", "CIM Database", "Key-User", "Release-Management"],
+    tags: ["Microsoft Places", "Hybrid Work", "Desk Booking", "M365"],
     en: {
-      kind: "Platform",
-      title: "PLM Evolution & Preparing the Move to a Web Client",
-      anchor: "Tier-2 automotive · PLM · CONTACT CIM Database",
+      kind: "Adoption",
+      title: "Microsoft Places - Hybrid Workplace & Desk Booking",
+      anchor: "Tier-2 automotive · Modern workplace · Pilot with three departments",
       context:
-        "The central PLM platform manages product data and development processes. Unlike the EDM platform for CAD and engineering data, its focus is product data and process management. The platform and its runtime environment had to be brought up to date and prepared for the next major release.",
+        "Hybrid work needs a reliable view of who is on site when, and which desks and rooms are available. A consistent solution integrated into Microsoft 365 was missing.",
       intervention:
-        "Operating and evolving the PLM platform CONTACT CIM Database. Service-level update including migration of the operating system and runtime environment, structured test phases with the business units, and a key-user organization. In parallel, preparing the major-release switch to a web-only client.",
+        "Introduction of Microsoft Places, starting as a pilot with three departments (IT Applications, SAP, IT management). Group-based access, a desk and room structure across several buildings, and separate booking rights per desk. Further rollout was planned step by step through pilot groups.",
       metrics: [
-        { value: "Service level", label: "Update incl. OS + runtime" },
-        { value: "Key users", label: "Organization established" },
-        { value: "Web client", label: "Major release prepared" },
+        { value: "Pilot", label: "Three departments" },
+        { value: "Several buildings", label: "Desk and room structure" },
+        { value: "Step by step", label: "Rollout via pilot groups" },
+      ],
+    },
+  },
+  {
+    id: "catena-x-preparation",
+    origin: "employer",
+    category: "transformation",
+    period: "2026",
+    status: "transferred",
+    kind: "Datenraum",
+    title: "Catena-X - Vorbereitung Datenraum & Traceability",
+    anchor: "Tier-2 Automotive · Kundenanforderung Automobil-OEM · Vorbereitung",
+    context:
+      "Ein Automobil-OEM fordert von seinen Zulieferern die Anbindung an das Catena-X-Datenökosystem. Damit verbunden sind Anforderungen an die Rückverfolgbarkeit in der Lieferkette bis auf Einzelteilebene.",
+    intervention:
+      "Vorbereitung der Catena-X-Anbindung: Bewertung der Onboarding-Optionen, Aufnahme der Anforderungen an Lieferketten- und Einzelteil-Rückverfolgbarkeit (u. a. über Maschinendaten) und erste Architekturentscheidungen. Das Vorhaben wurde in der Vorbereitungsphase übergeben und war nicht abgeschlossen.",
+    metrics: [
+      { value: "Vorbereitung", label: "Kein Abschluss" },
+      { value: "Onboarding", label: "Optionen bewertet" },
+      { value: "Traceability", label: "Anforderungen aufgenommen" },
+    ],
+    tags: ["Catena-X", "Traceability", "Datenraum", "Supply Chain"],
+    en: {
+      kind: "Data Space",
+      title: "Catena-X - Preparing Data Space Connection & Traceability",
+      anchor: "Tier-2 automotive · Requirement from an automotive OEM · Preparation",
+      context:
+        "An automotive OEM requires its suppliers to connect to the Catena-X data ecosystem. This comes with requirements for supply-chain traceability down to individual parts.",
+      intervention:
+        "Preparing the Catena-X connection: assessing onboarding options, capturing requirements for supply-chain and part-level traceability (including via machine data), and making initial architecture decisions. The initiative was handed over during preparation and was not completed.",
+      metrics: [
+        { value: "Preparation", label: "Not completed" },
+        { value: "Onboarding", label: "Options assessed" },
+        { value: "Traceability", label: "Requirements captured" },
       ],
     },
   },
@@ -453,6 +385,74 @@ export const cases: CaseStudy[] = [
         { value: "4 properties", label: "One brand line" },
         { value: "Astro 5", label: "+ TypeScript strict" },
         { value: "Self-host", label: "Coolify + Docker" },
+      ],
+    },
+  },
+  {
+    id: "sap-modernization-azure",
+    origin: "employer",
+    category: "enterprise",
+    period: "2025 - 2026",
+    status: "transferred",
+    kind: "Architecture",
+    title: "SAP Landscape Modernization in die Private Cloud",
+    anchor: "Tier-2 Automotive · SAP S/4HANA · Azure · Zielarchitektur & Roadmap",
+    context:
+      "Historisch gewachsene On-Premises-SAP-Landschaft mit umfangreichem Custom Code und ohne Clean Core. Für AI-gestützte SAP-Use-Cases (Joule, SAP OC) und den Roadmap-Horizont 2027 braucht es eine modernisierte Plattform.",
+    intervention:
+      "Erarbeitung von Zielarchitektur und Modernisierungs-Roadmap für eine historisch gewachsene SAP-Landschaft: SAP on Azure, Clean-Core-Ansatz mit Bewertung des Custom Codes, Identity- und SSO-Konzept, Teststrategie sowie Cutover- und Hypercare-Konzept. Meine Rolle umfasst Architektur und Roadmap, nicht die Gesamtumsetzung des Programms.",
+    metrics: [
+      { value: "2027", label: "Roadmap-Horizont" },
+      { value: "Clean Core", label: "Zielbild definiert" },
+      { value: "Architektur", label: "+ Roadmap, keine Gesamtumsetzung" },
+    ],
+    tags: ["SAP S/4HANA", "Azure", "Clean Core", "Zielarchitektur", "Roadmap"],
+    en: {
+      kind: "Architecture",
+      title: "SAP Landscape Modernization into the Private Cloud",
+      anchor: "Tier-2 automotive · SAP S/4HANA · Azure · Target architecture & roadmap",
+      context:
+        "An on-premises SAP landscape that grew over many years, with extensive custom code and no clean core. AI-supported SAP use cases (Joule, SAP OC) and the 2027 roadmap horizon require a modernized platform.",
+      intervention:
+        "Developing the target architecture and modernization roadmap for an SAP landscape that grew over many years: SAP on Azure, a clean-core approach with custom-code assessment, an identity and SSO concept, a test strategy, and cutover and hypercare concepts. My role covers architecture and roadmap, not the end-to-end delivery of the program.",
+      metrics: [
+        { value: "2027", label: "Roadmap horizon" },
+        { value: "Clean core", label: "Target state defined" },
+        { value: "Architecture", label: "+ roadmap, not full delivery" },
+      ],
+    },
+  },
+  {
+    id: "plm-web-client-evolution",
+    origin: "employer",
+    category: "enterprise",
+    period: "2025 - 2026",
+    status: "transferred",
+    kind: "Platform",
+    title: "PLM-Weiterentwicklung & Vorbereitung Web-Client-Wechsel",
+    anchor: "Tier-2 Automotive · PLM · CONTACT CIM Database",
+    context:
+      "Die zentrale PLM-Plattform führt Produktdaten und Entwicklungsprozesse. Anders als die EDM-Plattform für CAD- und Engineering-Daten steht hier die Produktdaten- und Prozessführung im Mittelpunkt. Plattform und Betriebsumgebung mussten auf einen aktuellen Stand gebracht und auf den nächsten Major-Release vorbereitet werden.",
+    intervention:
+      "Betrieb und Weiterentwicklung der PLM-Plattform CONTACT CIM Database. Servicelevel-Update einschließlich Migration von Betriebssystem und Laufzeitumgebung, strukturierte Testphasen mit den Fachbereichen und Aufbau einer Key-User-Organisation. Parallel Vorbereitung des Major-Release-Wechsels auf einen reinen Web-Client.",
+    metrics: [
+      { value: "Servicelevel", label: "Update inkl. OS + Runtime" },
+      { value: "Key-User", label: "Organisation aufgebaut" },
+      { value: "Web-Client", label: "Major-Release vorbereitet" },
+    ],
+    tags: ["PLM", "CIM Database", "Key-User", "Release-Management"],
+    en: {
+      kind: "Platform",
+      title: "PLM Evolution & Preparing the Move to a Web Client",
+      anchor: "Tier-2 automotive · PLM · CONTACT CIM Database",
+      context:
+        "The central PLM platform manages product data and development processes. Unlike the EDM platform for CAD and engineering data, its focus is product data and process management. The platform and its runtime environment had to be brought up to date and prepared for the next major release.",
+      intervention:
+        "Operating and evolving the PLM platform CONTACT CIM Database. Service-level update including migration of the operating system and runtime environment, structured test phases with the business units, and a key-user organization. In parallel, preparing the major-release switch to a web-only client.",
+      metrics: [
+        { value: "Service level", label: "Update incl. OS + runtime" },
+        { value: "Key users", label: "Organization established" },
+        { value: "Web client", label: "Major release prepared" },
       ],
     },
   },
@@ -595,74 +595,6 @@ export const cases: CaseStudy[] = [
 
   // ─── 2024 ───────────────────────────────────────────────
   {
-    id: "copilot-adoption-program",
-    origin: "employer",
-    category: "ai",
-    period: "2024 - 2026",
-    status: "ongoing",
-    kind: "Program",
-    title: "Microsoft Copilot & Agents Programm",
-    anchor: "Tier-2 Automotive · Cross-Function · Von Greenfield zum Agent-Programm",
-    context:
-      "Mit der Einführung von Microsoft 365 Copilot brauchte es eine Strategie, definierte Use-Cases und ein Betriebsmodell. Praktisches Verständnis dafür, was KI im Tagesgeschäft leisten kann, musste aufgebaut werden, auch um Schatten-AI in den Fachbereichen vorzubeugen.",
-    intervention:
-      "Aufbau des M365-Copilot-Programms von null bis zum unternehmensweiten Agent-Programm. Phase 1: Pilotgruppen, Champions-Netzwerk, Lizenz- und Datenschutz-Governance, Schulungen, Prompt-Coaching und Erfolgsmessung. Phase 2: Custom Agents mit Use-Cases in IT, Exportkontrolle, Logistik und HR, Agent-Governance, Enabler in den Fachbereichen, Feedback-Loops und eine Organizational-Skilling-Initiative mit Microsoft.",
-    metrics: [
-      { value: "Greenfield", label: "Von 0 aufgebaut" },
-      { value: "4 Domänen", label: "IT, Export, Logistik, HR" },
-      { value: "Governance", label: "Lizenz, Datenschutz, Agents" },
-    ],
-    tags: ["AI", "Copilot", "Agents", "Adoption", "Change-Management"],
-    en: {
-      kind: "Program",
-      title: "Microsoft Copilot & Agents Program",
-      anchor: "Tier-2 automotive · Cross-functional · From greenfield to agent program",
-      context:
-        "Introducing Microsoft 365 Copilot called for a strategy, defined use cases and an operating model. Practical understanding of what AI can do in day-to-day work had to be built up, also to prevent shadow AI in the business units.",
-      intervention:
-        "Building the M365 Copilot program from zero to a company-wide agent program. Phase 1: pilot groups, a champions network, licensing and data-protection governance, training, prompt coaching and success measurement. Phase 2: custom agents with use cases in IT, export control, logistics and HR, agent governance, enablers in the business units, feedback loops and an organizational skilling initiative with Microsoft.",
-      metrics: [
-        { value: "Greenfield", label: "Built from zero" },
-        { value: "4 domains", label: "IT, export, logistics, HR" },
-        { value: "Governance", label: "Licensing, privacy, agents" },
-      ],
-    },
-  },
-  {
-    id: "global-it-governance-service-management",
-    origin: "employer",
-    category: "leadership",
-    period: "2024 - 2026",
-    status: "ongoing",
-    kind: "Operating Model",
-    title: "Global IT Governance & Service Management",
-    anchor: "Tier-2 Automotive · 6 Standorte · DE, HU, UA, MK, MX, TN",
-    context:
-      "IT-Teams an sechs Standorten in sechs Ländern arbeiteten mit unterschiedlichen Abläufen, Standards und Dokumentationsständen. Der Service Desk brauchte eine Struktur, die sich an Services statt an Systemen orientiert.",
-    intervention:
-      "Aufbau gemeinsamer Governance- und Service-Strukturen für die IT-Teams an 6 Standorten (DE, HU, UA, MK, MX, TN): Global IT Meetings und regelmäßige Calls, gemeinsame Standards und Dokumentationspflichten. Dazu kontinuierliche Optimierung des Service Desks mit serviceorientierter Kategorienstruktur und Maßnahmen zur Akzeptanzverbesserung.",
-    metrics: [
-      { value: "6 Standorte", label: "Gemeinsame Standards" },
-      { value: "Global IT", label: "Meetings + regelmäßige Calls" },
-      { value: "Service Desk", label: "Serviceorientierte Kategorien" },
-    ],
-    tags: ["IT-Governance", "Service Management", "Service Desk", "Global IT"],
-    en: {
-      kind: "Operating Model",
-      title: "Global IT Governance & Service Management",
-      anchor: "Tier-2 automotive · 6 sites · DE, HU, UA, MK, MX, TN",
-      context:
-        "IT teams at six sites in six countries worked with different processes, standards and levels of documentation. The service desk needed a structure organized around services rather than systems.",
-      intervention:
-        "Establishing shared governance and service structures for the IT teams at 6 sites (DE, HU, UA, MK, MX, TN): global IT meetings and regular calls, common standards and documentation requirements. Alongside, continuous improvement of the service desk with a service-oriented category structure and measures to increase user acceptance.",
-      metrics: [
-        { value: "6 sites", label: "Common standards" },
-        { value: "Global IT", label: "Meetings + regular calls" },
-        { value: "Service desk", label: "Service-oriented categories" },
-      ],
-    },
-  },
-  {
     id: "sosafe-security-awareness",
     origin: "employer",
     category: "compliance",
@@ -727,6 +659,74 @@ export const cases: CaseStudy[] = [
         { value: "6", label: "Languages from one source" },
         { value: "Avatar + voice", label: "HeyGen + ElevenLabs" },
         { value: "Moodle", label: "Platform foundation" },
+      ],
+    },
+  },
+  {
+    id: "copilot-adoption-program",
+    origin: "employer",
+    category: "ai",
+    period: "2024 - 2026",
+    status: "transferred",
+    kind: "Program",
+    title: "Microsoft Copilot & Agents Programm",
+    anchor: "Tier-2 Automotive · Cross-Function · Von Greenfield zum Agent-Programm",
+    context:
+      "Mit der Einführung von Microsoft 365 Copilot brauchte es eine Strategie, definierte Use-Cases und ein Betriebsmodell. Praktisches Verständnis dafür, was KI im Tagesgeschäft leisten kann, musste aufgebaut werden, auch um Schatten-AI in den Fachbereichen vorzubeugen.",
+    intervention:
+      "Aufbau des M365-Copilot-Programms von null bis zum unternehmensweiten Agent-Programm. Phase 1: Pilotgruppen, Champions-Netzwerk, Lizenz- und Datenschutz-Governance, Schulungen, Prompt-Coaching und Erfolgsmessung. Phase 2: Custom Agents mit Use-Cases in IT, Exportkontrolle, Logistik und HR, Agent-Governance, Enabler in den Fachbereichen, Feedback-Loops und eine Organizational-Skilling-Initiative mit Microsoft.",
+    metrics: [
+      { value: "Greenfield", label: "Von 0 aufgebaut" },
+      { value: "4 Domänen", label: "IT, Export, Logistik, HR" },
+      { value: "Governance", label: "Lizenz, Datenschutz, Agents" },
+    ],
+    tags: ["AI", "Copilot", "Agents", "Adoption", "Change-Management"],
+    en: {
+      kind: "Program",
+      title: "Microsoft Copilot & Agents Program",
+      anchor: "Tier-2 automotive · Cross-functional · From greenfield to agent program",
+      context:
+        "Introducing Microsoft 365 Copilot called for a strategy, defined use cases and an operating model. Practical understanding of what AI can do in day-to-day work had to be built up, also to prevent shadow AI in the business units.",
+      intervention:
+        "Building the M365 Copilot program from zero to a company-wide agent program. Phase 1: pilot groups, a champions network, licensing and data-protection governance, training, prompt coaching and success measurement. Phase 2: custom agents with use cases in IT, export control, logistics and HR, agent governance, enablers in the business units, feedback loops and an organizational skilling initiative with Microsoft.",
+      metrics: [
+        { value: "Greenfield", label: "Built from zero" },
+        { value: "4 domains", label: "IT, export, logistics, HR" },
+        { value: "Governance", label: "Licensing, privacy, agents" },
+      ],
+    },
+  },
+  {
+    id: "global-it-governance-service-management",
+    origin: "employer",
+    category: "leadership",
+    period: "2024 - 2026",
+    status: "transferred",
+    kind: "Operating Model",
+    title: "Global IT Governance & Service Management",
+    anchor: "Tier-2 Automotive · 6 Standorte · DE, HU, UA, MK, MX, TN",
+    context:
+      "IT-Teams an sechs Standorten in sechs Ländern arbeiteten mit unterschiedlichen Abläufen, Standards und Dokumentationsständen. Der Service Desk brauchte eine Struktur, die sich an Services statt an Systemen orientiert.",
+    intervention:
+      "Aufbau gemeinsamer Governance- und Service-Strukturen für die IT-Teams an 6 Standorten (DE, HU, UA, MK, MX, TN): Global IT Meetings und regelmäßige Calls, gemeinsame Standards und Dokumentationspflichten. Dazu kontinuierliche Optimierung des Service Desks mit serviceorientierter Kategorienstruktur und Maßnahmen zur Akzeptanzverbesserung.",
+    metrics: [
+      { value: "6 Standorte", label: "Gemeinsame Standards" },
+      { value: "Global IT", label: "Meetings + regelmäßige Calls" },
+      { value: "Service Desk", label: "Serviceorientierte Kategorien" },
+    ],
+    tags: ["IT-Governance", "Service Management", "Service Desk", "Global IT"],
+    en: {
+      kind: "Operating Model",
+      title: "Global IT Governance & Service Management",
+      anchor: "Tier-2 automotive · 6 sites · DE, HU, UA, MK, MX, TN",
+      context:
+        "IT teams at six sites in six countries worked with different processes, standards and levels of documentation. The service desk needed a structure organized around services rather than systems.",
+      intervention:
+        "Establishing shared governance and service structures for the IT teams at 6 sites (DE, HU, UA, MK, MX, TN): global IT meetings and regular calls, common standards and documentation requirements. Alongside, continuous improvement of the service desk with a service-oriented category structure and measures to increase user acceptance.",
+      metrics: [
+        { value: "6 sites", label: "Common standards" },
+        { value: "Global IT", label: "Meetings + regular calls" },
+        { value: "Service desk", label: "Service-oriented categories" },
       ],
     },
   },
@@ -841,7 +841,7 @@ export const cases: CaseStudy[] = [
     category: "transformation",
     secondaryCategories: ["leadership"],
     period: "2022 - 2026",
-    status: "ongoing",
+    status: "transferred",
     kind: "Platform",
     title: "Data, KPI & BI-Plattform inkl. KPI-Datenerfassungsplattform",
     anchor: "Tier-2 Automotive · Cross-Function · Team, Plattform, KPIs",
@@ -943,21 +943,21 @@ export const cases: CaseStudy[] = [
     id: "team-aufbau-apps",
     origin: "employer",
     category: "leadership",
-    period: "2021 - laufend",
+    period: "2021 - 2026",
+    status: "transferred",
     kind: "Team-Build",
     title: "Aufbau Team IT Applications",
     anchor: "Tier-2 Automotive · Neues Sub-Team · Globale Coverage",
     context:
       "Die IT-Organisation hatte kein dediziertes Applications-Team. Anwendungen wurden zwischen Infrastruktur-Team und Fachbereichen betreut. Für M365-, AI- und Eigenentwicklungs-Initiativen brauchte es eine eigene Einheit mit klaren Verantwortlichkeiten.",
     intervention:
-      "Komplett-Aufbau eines neuen IT-Sub-Teams für Applications bei ODW-ELEKTRIK: Hiring, Onboarding, Skill-Profile, Verantwortungsmatrix, Kommunikation in die bestehende IT-Organisation. Heute eigene Lieferfähigkeit mit sechs disziplinarischen Direct Reports und Mandate-Coverage über die globale Organisation.",
+      "Komplett-Aufbau eines neuen IT-Sub-Teams für Applications bei ODW-ELEKTRIK: Hiring, Onboarding, Skill-Profile, Verantwortungsmatrix, Kommunikation in die bestehende IT-Organisation. Bis 2026 eigene Lieferfähigkeit mit sechs disziplinarischen Direct Reports und Mandate-Coverage über die globale Organisation.",
     metrics: [
       { value: "6 DR", label: "Direct Reports disziplinarisch" },
       { value: "Global", label: "Mandate-Coverage" },
       { value: "Greenfield", label: "Team-Build" },
     ],
     tags: ["Team-Aufbau", "Hiring", "Operating Model", "Leadership"],
-    hidePill: true,
     en: {
       kind: "Team Build",
       title: "Building the IT Applications Team",
@@ -965,7 +965,7 @@ export const cases: CaseStudy[] = [
       context:
         "The IT organization had no dedicated applications team. Applications were looked after between the infrastructure team and the business units. M365, AI and in-house development initiatives needed a dedicated unit with clear responsibilities.",
       intervention:
-        "Building a new IT sub-team for applications at ODW-ELEKTRIK from scratch: hiring, onboarding, skill profiles, responsibility matrix, communication into the existing IT organization. Today the team delivers on its own, with six direct reports under my line management and coverage across the global organization.",
+        "Building a new IT sub-team for applications at ODW-ELEKTRIK from scratch: hiring, onboarding, skill profiles, responsibility matrix, communication into the existing IT organization. By 2026 the team delivered on its own, with six direct reports under my line management and coverage across the global organization.",
       metrics: [
         { value: "6 DR", label: "Direct reports, line management" },
         { value: "Global", label: "Coverage across the organization" },
@@ -1115,7 +1115,7 @@ export const cases: CaseStudy[] = [
     category: "engineering",
     secondaryCategories: ["transformation"],
     period: "2019 - 2026",
-    status: "ongoing",
+    status: "transferred",
     kind: "Platform",
     title: "Prozessplattform: Power Platform CoE → Eigenentwicklung als Ablöse",
     anchor: "Tier-2 Automotive · Citizen Developer → Eigenentwicklung · Container",
@@ -1184,7 +1184,8 @@ export const cases: CaseStudy[] = [
     id: "it-strategie-odw-gesamtlaufzeit",
     origin: "employer",
     category: "leadership",
-    period: "2018 - laufend",
+    period: "2018 - 2026",
+    status: "transferred",
     kind: "Strategy",
     title: "IT-Strategie & Roadmap 2030",
     anchor: "Tier-2 Automotive · Hidden Champion · Mehrjährige Linie",
@@ -1198,7 +1199,6 @@ export const cases: CaseStudy[] = [
       { value: "Reaktiv → Antwortfähig", label: "Operating Model" },
     ],
     tags: ["Strategie", "Roadmap", "Cloud-First", "AI-Enablement", "TOGAF"],
-    hidePill: true,
     en: {
       kind: "Strategy",
       title: "IT Strategy & Roadmap 2030",

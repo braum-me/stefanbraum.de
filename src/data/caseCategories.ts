@@ -60,7 +60,7 @@ export const caseCategories: CaseCategory[] = [
     number: "06",
     title: "Führung & Team",
     subline:
-      "Teamaufbau, Direct Reports, stellv. Leitung, KPI-Steuerung. Kurze Wege zu Geschäftsführung und Fachbereichen.",
+      "Teamaufbau, Direct Reports, Gesamtverantwortung globale IT, KPI-Steuerung. Kurze Wege zu Geschäftsführung und Fachbereichen.",
     icon: "people",
   },
 ];

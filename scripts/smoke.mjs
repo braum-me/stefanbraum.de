@@ -29,8 +29,8 @@ const EXPECTED_SECTIONS = [
   "kontakt",
 ];
 const TRANSLATED = ["/", "/blog/", "/impressum/", "/datenschutz/"];
-/** Begriffe, die in Phase 1 nirgends im ausgelieferten HTML stehen dürfen. */
-const FORBIDDEN_TERMS = [/eissmann/i, /tacto/i];
+/** Begriffe, die nirgends im ausgelieferten HTML stehen dürfen. */
+const FORBIDDEN_TERMS = [/tacto/i];
 const EXPECTED_CASES = 29;
 
 const failures = [];
@@ -213,7 +213,10 @@ async function main() {
       const blocks = jsonLd(body);
       const person = blocks.find((b) => b["@type"] === "Person");
       check(Boolean(person?.jobTitle), `${p}: Person-JSON-LD ohne jobTitle`);
-      check(person?.worksFor?.name === "ODW-Elektrik", `${p}: Person.worksFor != ODW-Elektrik`);
+      check(
+        person?.worksFor?.name === "Eissmann Group Automotive",
+        `${p}: Person.worksFor != Eissmann Group Automotive`,
+      );
     } catch (e) {
       fail(`${p}: JSON-LD nicht parsebar (${e.message})`);
     }
@@ -269,6 +272,7 @@ async function main() {
             "Pilot",
             "Vorbereitung",
             "Abgeschlossen &amp; übergeben",
+            "Übergeben",
             "Vorevaluierung abgeschlossen",
           ]
         : [
@@ -276,6 +280,7 @@ async function main() {
             "Pilot",
             "Preparation",
             "Completed &amp; handed over",
+            "Handed over",
             "Pre-evaluation completed",
           ];
     for (const label of statusLabels)

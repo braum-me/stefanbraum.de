@@ -117,24 +117,24 @@ describe("status", () => {
   const expected: Record<string, string> = {
     "aboutexport-saas": "ongoing",
     "braum-x-hub": "ongoing",
-    "outline-knowledge-base": "ongoing",
+    "outline-knowledge-base": "transferred",
     "modern-intranet-ai-knowledge-agent": "handed-over",
-    "power-platform-coe": "ongoing",
+    "power-platform-coe": "transferred",
     "hr-transformation-evaluation": "pre-evaluation-completed",
-    "sap-modernization-azure": "ongoing",
-    "copilot-adoption-program": "ongoing",
+    "sap-modernization-azure": "transferred",
+    "copilot-adoption-program": "transferred",
     "adobe-sign-digital-signature": "completed",
     "lexisnexis-patent-analytics": "completed",
-    "global-bi-platform": "ongoing",
+    "global-bi-platform": "transferred",
     "sosafe-security-awareness": "in-operation",
     "ai-elearning-platform": "in-operation",
     "managed-soc-endpoint-security": "in-operation",
     "cyber-risk-bcm-framework": "completed",
     "it-due-diligence": "completed",
-    "microsoft-places-hybrid-workplace": "pilot",
-    "plm-web-client-evolution": "ongoing",
-    "catena-x-preparation": "preparation",
-    "global-it-governance-service-management": "ongoing",
+    "microsoft-places-hybrid-workplace": "transferred",
+    "plm-web-client-evolution": "transferred",
+    "catena-x-preparation": "transferred",
+    "global-it-governance-service-management": "transferred",
   };
 
   it("uses the editorial status from the hand-over", () => {
@@ -151,7 +151,7 @@ describe("status", () => {
       "copilot-adoption-program",
       "sap-modernization-azure",
     ]) {
-      assert.equal(resolveCaseStatus(byId(id), later), "ongoing", id);
+      assert.equal(resolveCaseStatus(byId(id), later), "transferred", id);
     }
     assert.equal(resolveCaseStatus(byId("adobe-sign-digital-signature"), later), "completed");
   });
@@ -159,13 +159,13 @@ describe("status", () => {
   it("renders pills that do not overstate progress", () => {
     const pill = (id: string) => caseStatusPill(byId(id), publication);
     assert.equal(pill("managed-soc-endpoint-security"), "in-operation");
-    assert.equal(pill("microsoft-places-hybrid-workplace"), "pilot");
-    assert.equal(pill("catena-x-preparation"), "preparation");
+    assert.equal(pill("microsoft-places-hybrid-workplace"), "transferred");
+    assert.equal(pill("catena-x-preparation"), "transferred");
     assert.equal(pill("modern-intranet-ai-knowledge-agent"), "handed-over");
     assert.equal(pill("hr-transformation-evaluation"), "pre-evaluation-completed");
     assert.equal(pill("adobe-sign-digital-signature"), null);
-    assert.equal(pill("team-aufbau-apps"), null, "hidePill");
-    assert.equal(pill("it-strategie-odw-gesamtlaufzeit"), null, "hidePill");
+    assert.equal(pill("team-aufbau-apps"), "transferred");
+    assert.equal(pill("it-strategie-odw-gesamtlaufzeit"), "transferred");
   });
 
   it("has DE and EN labels and hints for every status", () => {
